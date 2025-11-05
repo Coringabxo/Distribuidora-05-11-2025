@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="crud_Colmeia.ColmeiaListController"
+            prefWidth="800"
+            prefHeight="500"
+            stylesheets="@/globalStyle/style.css">
+
+    <VBox spacing="10">
+        <padding>
+            <Insets top="10" right="10" bottom="10" left="10"/>
+        </padding>
+
+        <children>
+            <Label text="Gerenciamento de Energetico" styleClass="titulo-principal"/>
+        
+            <TableView fx:id="tableEnergetico" prefHeight="400">
+                <columns>
+                    <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                    <TableColumn fx:id="colIdentificacao" text="Identificação" prefWidth="120"/>
+                    <TableColumn fx:id="colLocalizacao" text="Localização" prefWidth="120"/>
+                    <TableColumn fx:id="colTipo" text="Tipo" prefWidth="100"/>
+                    <TableColumn fx:id="colStatus" text="Situação" prefWidth="100"/>
+                    <TableColumn fx:id="colData" text="Data de Instalação" prefWidth="150"/>
+                    <TableColumn fx:id="colQuadros" text="Nº Quadros" prefWidth="100"/>
+                </columns>
+            </TableView>
+
+            <HBox spacing="10">
+                <Button text="Cadastrar" onAction="#abrirCadastro" styleClass="button02"/>
+                <Button text="Editar" onAction="#editarColmeia" styleClass="button02"/>
+                <Button text="Excluir" onAction="#excluirColmeia" styleClass="button02"/>
+            </HBox>
+        </children>
+    </VBox>
+</AnchorPane>
